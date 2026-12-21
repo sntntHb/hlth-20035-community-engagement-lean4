@@ -1,6 +1,7 @@
 # HLTH-20035: Formal Statistical & Ethical Theory of Community Engagement in Global Health Research (Lean 4)
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20035-community-engagement-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20035-community-engagement-lean4/actions/workflows/verify-lean4.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468223.svg)](https://doi.org/10.5281/zenodo.25468223)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) resolution of the core statistical, methodological, and ethical resource-allocation questions in **HLTH-20035** (Paulina O. Tindana, Jerome A. Singh, C. Shawn Tracy, Ross E. G. Upshur, Abdallah S. Daar, Peter A. Singer, Janet Frohlich, and James V. Lavery, *"Grand Challenges in Global Health: Community Engagement in Research in Developing Countries"*, *PLOS Medicine* **4**(9), e273, 2007, `doi:10.1371/journal.pmed.0040273`).
 
@@ -19,3 +20,9 @@ lean --version   # leanprover/lean4:v4.36.0
 lean CommunityEngagementResolution.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (v1.0.0):** [10.5281/zenodo.25468223](https://doi.org/10.5281/zenodo.25468223)
+- **Concept DOI (all versions):** [10.5281/zenodo.25468222](https://doi.org/10.5281/zenodo.25468222)
+- **Zenodo Record:** https://zenodo.org/records/25468223
