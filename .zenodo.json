@@ -1,0 +1,26 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20035: HLTH-20035: Formal Statistical & Ethical Theory of Community Engagement in Global Health Research (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20035</strong> (Paulina O. Tindana, Jerome A. Singh, C. Shawn Tracy, Ross E. G. Upshur, Abdallah S. Daar, Peter A. Singer, Janet Frohlich, and James V. Lavery, <em>Grand Challenges in Global Health: Community Engagement in Research in Developing Countries</em>, <em>PLOS Medicine</em> *<em>4</em>*(9). It formalizes idealized mathematical structures related to <strong>HLTH-20035: Formal Statistical &amp; Ethical Theory of Community Engagement in Global Health Research (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 1 main theorem is proved: (1) <code>engagement_variance_reduction</code> (engagement variance reduction) establishes <code>s2 / (n · r1) − s2 / (n · r2) = (s2 · (r2 − r1)) / (n · r1 · r2) ∧ s2 / (n · r2) &lt; s2 / (n · r1) ∧ 1 / r2 &lt; 1 / r1</code>.</p><p>All proofs are machine-checked in <code>CommunityEngagementResolution.lean</code> (1,238 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20035-community-engagement-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "community",
+    "engagement"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1371/journal.pmed.0040273",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20035: Statistical Power, Non-Response Bias, Informed Consent Cascades, and Optimal Community-Engagement Investment in Global Health Research"
+title: "Lean 4 Mathematical Model Formalization for HLTH-20035: HLTH-20035: Formal Statistical & Ethical Theory of Community Engagement in Global Health Research (Lean 4)"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20035-community-engagement-lean4"
 doi: "10.5281/zenodo.25468223"
 license: MIT
